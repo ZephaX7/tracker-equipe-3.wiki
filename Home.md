@@ -8,7 +8,9 @@ Welcome to the tracker-equipe-3 wiki!
 | Augustin Benoit                 | @Augustin-Benoit     |
 |Preston Walter-Bassette          | @Prestonwalterbassette |
  
-## Où parler de quoi- Travail en cours et blocages : commentaire dans l'issue concernée- Questions rapides : canal « trackr-equipe-N » (toute décision y est recopiée ici)- Règles et comptes rendus : ce Wiki
+Travail en cours et blocages : commentaire dans l'issue concernée
+Questions rapides : canal « trackr-equipe-3 » (toute décision y est recopiée ici)
+Règles et comptes rendus : ce Wiki
  
 ## Nos règles
 1. Aucun push direct sur main : tout passe par une Pull Request relue.
