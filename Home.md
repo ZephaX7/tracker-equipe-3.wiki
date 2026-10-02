@@ -5,8 +5,8 @@ Welcome to the tracker-equipe-3 wiki!
 |-------------|---------------|
 | Romain Voynier | @RomainVoynoer   |
 | Theo Delourneau-Maussant         | @ZephaX7          |
-| Augustin Benoit                  @Augustin-Benoit     |
-|Preston Walter-Bassette           @Prestonwalterbassette |
+| Augustin Benoit                 | @Augustin-Benoit     |
+|Preston Walter-Bassette          | @Prestonwalterbassette |
  
 ## Où parler de quoi- Travail en cours et blocages : commentaire dans l'issue concernée- Questions rapides : canal « trackr-equipe-N » (toute décision y est recopiée ici)- Règles et comptes rendus : ce Wiki
  
