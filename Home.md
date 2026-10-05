@@ -3,7 +3,7 @@ Welcome to the tracker-equipe-3 wiki!
 ## Membres
 | Nom         | Pseudo GitHub |
 |-------------|---------------|
-| Romain Voynier | @RomainVoynoer   |
+| Romain Voynier | @RomainVoynier   |
 | Theo Delourneau-Maussant         | @ZephaX7          |
 | Augustin Benoit                 | @Augustin-Benoit     |
 |Preston Walter-Bassette          | @Prestonwalterbassette |
