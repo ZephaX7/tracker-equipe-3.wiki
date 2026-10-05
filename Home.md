@@ -1,8 +1,8 @@
 Welcome to the tracker-equipe-3 wiki!
 
 ## Membres
-| Nom         | Pseudo GitHub || Rôle |
-|-------------|---------------||------|
+| Nom         | Pseudo GitHub | Rôle |
+|-------------|---------------|------|
 | Romain Voynier | @RomainVoynier   | Développeur    |
 | Theo Delourneau-Maussant         | @ZephaX7          | Chef de projet    |
 | Augustin Benoit                 | @Augustin-Benoit     | Développeur    |
