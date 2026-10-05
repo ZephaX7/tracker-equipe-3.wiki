@@ -1,12 +1,12 @@
 Welcome to the tracker-equipe-3 wiki!
 
 ## Membres
-| Nom         | Pseudo GitHub |
-|-------------|---------------|
-| Romain Voynier | @RomainVoynier   |
-| Theo Delourneau-Maussant         | @ZephaX7          |
-| Augustin Benoit                 | @Augustin-Benoit     |
-|Preston Walter-Bassette          | @Prestonwalterbassette |
+| Nom         | Pseudo GitHub || Rôle |
+|-------------|---------------||------|
+| Romain Voynier | @RomainVoynier   | Développeur    |
+| Theo Delourneau-Maussant         | @ZephaX7          | Chef de projet    |
+| Augustin Benoit                 | @Augustin-Benoit     | Développeur    |
+|Preston Walter-Bassette          | @Prestonwalterbassette | Développeur    |
  
 Travail en cours et blocages : commentaire dans l'issue concernée
 Questions rapides : canal « trackr-equipe-3 » (toute décision y est recopiée ici)
